@@ -1,0 +1,9 @@
+{% extends "@Contao/content_element/_base.html.twig" %}
+
+{% block content %}
+    {% if backend_preview %}
+        <p>Grades.com review widget{% if widget_type %}: {{ widget_type }}{% endif %}</p>
+    {% elseif widget %}
+        {{ widget|raw }}
+    {% endif %}
+{% endblock %}

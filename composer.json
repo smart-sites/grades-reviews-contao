@@ -1,0 +1,43 @@
+{
+    "name": "gradescom/contao-grades-reviews",
+    "description": "Contao content element that shows your Google reviews and reviews from other sites with a Grades.com review widget.",
+    "type": "contao-bundle",
+    "keywords": ["contao", "contao-bundle", "grades.com", "reviews", "google reviews", "review widget", "testimonials", "ratings", "content element"],
+    "homepage": "https://www.grades.com/integrations",
+    "license": "MIT",
+    "authors": [
+        {"name": "Grades.com", "email": "support@grades.com", "homepage": "https://www.grades.com"}
+    ],
+    "support": {
+        "email": "support@grades.com",
+        "issues": "https://github.com/smart-sites/grades-reviews-contao/issues",
+        "source": "https://github.com/smart-sites/grades-reviews-contao",
+        "docs": "https://github.com/smart-sites/grades-reviews-contao/blob/main/README.md"
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-dom": "*",
+        "contao/core-bundle": "^5.3 || ^6.0",
+        "symfony/config": "^6.4 || ^7.0 || ^8.0",
+        "symfony/dependency-injection": "^6.4 || ^7.0 || ^8.0",
+        "symfony/http-foundation": "^6.4 || ^7.0 || ^8.0",
+        "symfony/http-kernel": "^6.4 || ^7.0 || ^8.0"
+    },
+    "require-dev": {
+        "contao/manager-plugin": "^2.0"
+    },
+    "conflict": {
+        "contao/manager-plugin": "<2.0 || >=3.0"
+    },
+    "autoload": {
+        "psr-4": {"GradesCom\\ContaoGradesReviews\\": "src/"}
+    },
+    "extra": {
+        "contao-manager-plugin": "GradesCom\\ContaoGradesReviews\\ContaoManager\\Plugin"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {"contao-components/installer": true, "contao/manager-plugin": true, "php-http/discovery": false}
+    },
+    "minimum-stability": "stable"
+}
